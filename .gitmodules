@@ -1,0 +1,15 @@
+[submodule "components/ssd1306"]
+	path = components/ssd1306
+	url = https://github.com/dmaeda/ssd1306.git
+[submodule "components/esp32_wifi_manager"]
+	path = components/esp32_wifi_manager
+	url = https://github.com/dmaeda/esp32_wifi_manager.git
+[submodule "components/esp_timesync_scheduler"]
+	path = components/esp_timesync_scheduler
+	url = https://github.com/dmaeda/esp_timesync_scheduler.git
+[submodule "components/esp_ds18b20"]
+	path = components/esp_ds18b20
+	url = https://github.com/dmaeda/esp_ds18b20.git
+[submodule "components/esp_temperature_control"]
+	path = components/esp_temperature_control
+	url = https://github.com/dmaeda/esp_temperature_control.git

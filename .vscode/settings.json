@@ -1,0 +1,19 @@
+{
+  "idf.currentSetup": "C:/Espressif/frameworks/esp-idf-v5.5.3/",
+  "idf.openOcdConfigs": [
+    "board/esp32-wrover-kit-3.3v.cfg"
+  ],
+  "idf.portWin": "COM12",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32"
+  },
+  "idf.baudRate": 115200,
+  "idf.flashBaudRate": "115200",
+  "clangd.path": "C:\\Espressif\\tools\\esp-clang\\15.0.0-23786128ae\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=c:\\projetos\\ESP\\github\\aquarium_esp32\\build"
+  ],
+  "idf.flashType": "UART"
+}

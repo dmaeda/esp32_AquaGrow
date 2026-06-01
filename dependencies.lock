@@ -1,0 +1,28 @@
+dependencies:
+  esp32-ds18b20:
+    component_hash: 7579f2a9549a5c84c39423637f35b20316607cd216103383ebc297accc56c140
+    dependencies: []
+    source:
+      git: https://github.com/DavidAntliff/esp32-ds18b20.git
+      path: .
+      type: git
+    version: 99eb5dd55536fd79b4bd5790f1430c218c51410f
+  esp32-owb:
+    component_hash: 1254b2a8b9057d7101d1dea171c624b5d28bcab4b1a8cc3b2870a2f49eb26905
+    dependencies: []
+    source:
+      git: https://github.com/DavidAntliff/esp32-owb.git
+      path: .
+      type: git
+    version: cdd344f9b60ec17cac9f60399db30c5a35896ec2
+  idf:
+    source:
+      type: idf
+    version: 5.5.3
+direct_dependencies:
+- esp32-ds18b20
+- esp32-owb
+- idf
+manifest_hash: 7b2752dae65530d5b52f226122275db0738b793087ee3d1cbad2652b9b373935
+target: esp32
+version: 2.0.0
